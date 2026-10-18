@@ -1,0 +1,44 @@
+#logo {
+    width: 100px;
+    height: 200px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  
+}
+
+.focim {
+    text-align: center;
+    color: white;
+
+}
+
+.torzs {
+     text-align: center;
+    color: white;
+
+}
+
+table {
+    border-collapse: 5px white;
+    color: white;
+    margin-top: 25px;
+    padding: 0px
+}
+
+.edzo {
+    color: white;
+}
+
+.amorim {
+    width: 300px;
+    height: 200px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.nagy{
+    color: white;
+    
+}
