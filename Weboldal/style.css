@@ -16,10 +16,11 @@
 .torzs {
     text-align:center;
     color: white;
+    font-size: 22px;
 }
 
 a {
-    color: white;
+    color: lightskyblue;
 }
 
 .edzo {
@@ -47,11 +48,44 @@ table {
 }
 
 .nagy{
-    color: white;   
+    color: white;
+    font-size: 20px;   
 }
 
 .maldini {
     display: block;
     margin-left: auto;
     margin-right: auto;
+}
+
+#maldini {
+    text-decoration: underline;
+}
+
+.baresi {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#sevcsenko {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stadion {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+#belul {
+    width: 500px;
+    height: 330px;
+}
+
+#kivul {
+    height: 330px;
+    width: 500px;
 }
