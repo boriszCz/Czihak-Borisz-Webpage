@@ -118,3 +118,37 @@ h1 {
     color: white;
     text-align: center;
 }
+
+.ramos {
+    float: right;
+    height: 320px;
+    width: 320px;
+    border-radius: 15px;
+    border: solid 3px white;
+}
+
+#ramos {
+    color: white;
+    text-decoration: underline;
+    text-align: left;
+}
+
+#moreira {
+    float: left;
+    width: 440px;
+    height: 558px;
+    border-radius: 15px;
+    border: solid 3px white;
+}
+
+.rabiot {
+    float: right;
+    height: 675px;
+    width: 540px;
+    border-radius: 15px;
+    border: solid 3px white;
+}
+
+#rabiot {
+    text-decoration: underline;
+}
