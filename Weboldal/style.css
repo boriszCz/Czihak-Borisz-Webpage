@@ -31,6 +31,7 @@ a:hover {
     text-align:center;
     color: white;
     font-size: 22px;
+    padding: 10px;
 }
 
 a {
@@ -53,13 +54,14 @@ a {
 table {
     border: 1px solid white;
     color: white;
-    border-collapse:collapse;
+    border-collapse: collapse;
     margin: auto;
     margin-top: 20px;
     margin-bottom: 10px;
-    height: 50px;
-    width: 500px;
+    height: 100px;
+    width: 600px;
     text-align: center;
+
 }
 
 .nagy{
@@ -151,4 +153,56 @@ h1 {
 
 #rabiot {
     text-decoration: underline;
+}
+
+.pavlovic {
+    border-radius: 15px;
+    border: solid 3px white;
+    float: left;
+}
+
+#pavlovic {
+    text-decoration: underline;
+}
+
+.pulisic {
+    text-decoration: underline;
+}
+
+#pulisic {
+    float: right;
+    border-radius: 15px;
+    border: solid 3px white;
+    height: 600px;
+    width: 600px;
+}
+
+#kezdo {
+    border-radius: 15px;
+    border: solid 3px white;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+.modric {
+    text-decoration: underline;
+}
+
+#modric {
+    border-radius: 15px;
+    border: solid 3px white;
+    float: left;
+    width: 375px;
+    height: 500px;
+}
+
+.maignan {
+    text-decoration: underline;
+}
+
+#maignan {
+    float: right;
+    border-radius: 15px;
+    border: solid 3px white;
 }
